@@ -1,0 +1,46 @@
+# Security Alert Investigation Report
+
+**Project:** Linux Endpoint Monitoring using Wazuh
+**Alert:** SSH Authentication Failure
+**Target:** Ubuntu Linux Endpoint
+**Source:** Kali Linux VM
+**Status:** Investigation in progress
+
+## 1. Alert Summary
+
+Wazuh detected an SSH authentication failure on the monitored Ubuntu endpoint.
+
+## 2. Evidence Collected
+
+- Alert timestamp: DEC 28,2026 @ 21:56:32
+- Wazuh agent: arun
+- Rule ID: 2502
+- Source IP: 10.0.2.4
+- Target username: ubuntu
+
+
+
+## 3. Investigation
+
+- Checked the source IP against the Kali VM address.
+- Examined Ubuntu SSH authentication logs.
+- Checked for repeated authentication failures.
+- Checked for successful authentication events.
+
+## 4. Findings
+
+First time user executed the sudo command
+
+## 5. MITRE ATT&CK Mapping
+
+T1110 – Brute Force, only if the observed activity supports this classification.
+
+## 6. Recommended Response
+
+- Continue monitoring authentication attempts.
+- Investigate unexpected successful logins.
+- Review the targeted account.
+- Escalate confirmed suspicious activity according to the incident response procedure.
+
+## 7. Conclusion
+
